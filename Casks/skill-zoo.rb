@@ -1,8 +1,8 @@
 cask "skill-zoo" do
-  version "1.3.6"
+  version "1.3.7"
 
   url "https://github.com/luochang212/skill-zoo/releases/download/v#{version}/Skill-Zoo-v#{version}-macOS.dmg"
-  sha256 "e5be9185ca9feebcf72409946d90c832e068eb5dab80e1b47af17e185d57d0e0"
+  sha256 "1d4dea20057e89eccf6517c752208b6deae45ee4e2b033ece22016ebc9197b62"
 
   name "Skill Zoo"
   desc "Local GUI tool for managing AI Agent Skills"
